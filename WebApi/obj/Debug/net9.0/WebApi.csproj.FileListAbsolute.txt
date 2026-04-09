@@ -135,3 +135,4 @@ C:\Users\user\Desktop\Exam-5\LibraryManagement\WebApi\bin\Debug\net9.0\ru\Micros
 C:\Users\user\Desktop\Exam-5\LibraryManagement\WebApi\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
 C:\Users\user\Desktop\Exam-5\LibraryManagement\WebApi\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
 C:\Users\user\Desktop\Exam-5\LibraryManagement\WebApi\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\user\Desktop\Exam-5\LibraryManagement\WebApi\obj\Debug\net9.0\WebApi.sourcelink.json

@@ -49,7 +49,7 @@ public class BookRepository(DataContext context) : IBookRepository
             .Take((int)filter.PageSize)
             .ToListAsync();
 
-        return PagedResult<Book>.Ok(items, totalCount, filter.PageNumber, filter.PageSize); 
+        return PagedResult<Book>.Ok(items, totalCount, filter.PageNumber, (int)filter.PageSize); 
     }
 
     public async Task<Book?> GetByIdAsync(int id)
